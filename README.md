@@ -1,8 +1,6 @@
 # LogLens — web日志分析与回溯平台
 
-纯本地运行的 Web 日志态势感知、威胁分析与检索回溯平台。单个可执行 jar，零外网依赖（Bootstrap / ECharts 全部内嵌），导入即分析，开箱即用。
-
-![态势总览](docs/screenshots/overview.png)
+纯本地运行的 Web 日志威胁分析与检索回溯平台。单个可执行 jar，零外网依赖（Bootstrap / ECharts 全部内嵌），导入即分析，开箱即用。
 
 ## 特性
 
