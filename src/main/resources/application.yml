@@ -1,0 +1,31 @@
+server:
+  port: 8081
+  tomcat:
+    # 大文件上传场景放宽限制
+    max-http-form-post-size: -1
+
+spring:
+  application:
+    name: weblog-lens
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 4096MB
+      max-request-size: 4096MB
+      file-size-threshold: 10MB
+
+lens:
+  # 工作目录（相对于jar运行目录，可绝对路径覆盖）
+  data-dir: ./data
+  # 默认时区：解析不带时区信息的时间串时使用
+  default-timezone: GMT+8
+  # 每多少行提交一批到内存索引
+  batch-lines: 5000
+  # 数据集最大记录数保护
+  max-records: 8000000
+  # 解析失败率超过该值时中止导入（格式不匹配保护）
+  error-abort-ratio: 0.8
+
+logging:
+  level:
+    root: info
